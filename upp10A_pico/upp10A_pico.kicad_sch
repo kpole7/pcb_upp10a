@@ -9779,9 +9779,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 251.46 123.19 0)
-			(hide yes)
+		(property "Value" "100n"
+			(at 248.92 123.952 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12275,7 +12274,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "37918622-15b2-417b-ac15-7ebc2e1192b3")
 		(property "Reference" "C12"
 			(at 269.24 104.521 0)
@@ -12288,9 +12286,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
-			(at 269.24 105.791 0)
-			(hide yes)
+		(property "Value" "? uF/7V"
+			(at 269.494 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13144,7 +13141,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "50fb4858-86c6-4a70-8ed3-890fa4d8d620")
 		(property "Reference" "#PWR038"
 			(at 143.51 52.07 0)
@@ -13158,7 +13154,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 143.51 43.18 0)
+			(at 143.256 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13514,9 +13510,8 @@
 				)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 46.9963 45.72 90)
-			(hide yes)
+		(property "Value" "100n"
+			(at 47.244 52.324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14235,9 +14230,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 187.96 82.55 0)
-			(hide yes)
+		(property "Value" "n.m."
+			(at 186.944 83.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14631,9 +14625,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "? uF/25V"
 			(at 260.35 122.301 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14712,9 +14705,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 173.99 71.12 0)
-			(hide yes)
+		(property "Value" "470"
+			(at 181.61 74.676 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15137,7 +15129,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6d784ede-68b2-4562-aa37-86e8702cac54")
 		(property "Reference" "C1"
 			(at 92.71 33.0263 0)
@@ -15150,9 +15141,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 92.71 34.2963 0)
-			(hide yes)
+		(property "Value" "100n"
+			(at 91.694 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15470,9 +15460,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 260.35 106.68 0)
-			(hide yes)
+		(property "Value" "100n"
+			(at 257.81 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17275,9 +17264,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 177.8 48.26 0)
-			(hide yes)
+		(property "Value" "10k"
+			(at 176.784 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17832,9 +17820,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 52.07 34.2963 0)
-			(hide yes)
+		(property "Value" "100n"
+			(at 42.926 34.036 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18144,9 +18131,8 @@
 				)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 46.9963 38.1 90)
-			(hide yes)
+		(property "Value" "100n"
+			(at 47.244 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18224,9 +18210,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 251.46 106.68 0)
-			(hide yes)
+		(property "Value" "100n"
+			(at 250.444 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20151,7 +20136,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cb7443db-e382-4127-b338-067a6713ec47")
 		(property "Reference" "D3"
 			(at 179.07 65.9765 90)
@@ -20164,9 +20148,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_Small"
-			(at 179.07 67.2465 90)
-			(hide yes)
+		(property "Value" "LED"
+			(at 179.07 68.072 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -304,7 +304,7 @@
     "last_paths": {
       "gencad": "",
       "idf": "",
-      "netlist": "",
+      "netlist": "upp10A_pico.net",
       "plot": "",
       "specctra_dsn": "",
       "step": "",
